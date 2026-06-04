@@ -39,6 +39,8 @@ src/
 ## Setup & run
 
 ```bash
+cp .env.example .env
+
 npm install
 
 # Terminal 1: the mock ping-post backend (listens on :9000)
