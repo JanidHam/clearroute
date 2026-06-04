@@ -1,0 +1,39 @@
+---
+const faqs = [
+  {
+    q: "How much does it cost to ship a car?",
+    a: "Pricing depends on distance, vehicle type, and timing. Enter your route above for a free, no-obligation quote.",
+  },
+  {
+    q: "Is my car insured during transport?",
+    a: "Yes. Every carrier we match you with carries cargo insurance, and your vehicle is covered in transit.",
+  },
+  {
+    q: "How long does shipping take?",
+    a: "Most routes take 1 to 7 days depending on distance. Your carrier confirms a window when you book.",
+  },
+  {
+    q: "Do I have to pay upfront?",
+    a: "No deposit to get matched. You pay once a carrier is assigned to your shipment.",
+  },
+];
+---
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2">Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      {faqs.map((item) => (
+        <details class="qa">
+          <summary>
+            {item.q}
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </summary>
+          <p class="ans">{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+---
+import QuoteForm from "./QuoteForm.tsx";
+---
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Licensed, Bonded &amp; Insured Carriers</p>
+      <h1 class="h1">Ship your car, door to door.</h1>
+      <p class="lead">Get a free quote from vetted carriers in minutes. No upfront deposit, no hidden fees.</p>
+      <ul class="trust-list">
+        <li>
+          <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+          No upfront deposit — pay once a carrier is assigned
+        </li>
+        <li>
+          <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+          Every carrier is licensed &amp; insured in transit
+        </li>
+        <li>
+          <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+          Door-to-door pickup and delivery on your schedule
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <div id="quote">
+        <QuoteForm client:load />
+      </div>
+
+      <!-- Trust badge row directly under the card — static, outside the island -->
+      <div class="badge-row">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          BBB Accredited
+        </span>
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"></circle><path d="M8.5 12.5 7 22l5-3 5 3-1.5-9.5"></path></svg>
+          FMCSA Licensed
+        </span>
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          Fully Insured in Transit
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
