@@ -2,9 +2,13 @@
 
 ## Tools
 
-- **Claude Opus 4.8 (desktop/web)** — strategist and architect. Validated tradeoffs, set the constraints, authored the deterministic prompts that drove the other two tools, and audited every execution plan before it ran.
-- **Claude Design (research preview)** — first-pass visual. Generated the landing layout and the HTML/Tailwind v4 structure from a deterministic spec.
-- **Claude Code** — execution. Decomposed the approved mockup into the static Astro shell plus the single React island, wired the shared schema and the two API routes, and ran the live end-to-end verification.
+- **Claude Opus 4.8 (desktop/web)** strategist and architect. Validated tradeoffs, set the constraints, authored the deterministic prompts that drove the other two tools, and audited every execution plan before it ran.
+- **Claude Design (research preview)** first-pass visual. Generated the landing layout and the HTML/Tailwind v4 structure from a deterministic spec.
+- **Claude Code** execution. Decomposed the approved mockup into the static Astro shell plus the single React island, wired the shared schema and the two API routes, and ran the live end-to-end verification.
+- **Astro skill** (`.claude/skills/astro-framework`, MIT, by "delineas") — a
+  third-party skill I added to give Claude Code strong Astro defaults
+  (islands, client directives, SSR adapters, zod content schemas). I selected
+  it, directed its use, and reviewed all output.
 
 ## Delegated vs owned
 
